@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="월세부터 치약 한 통까지, 내 생활을 유지하는 데 드는 비용을 하루로 환산해 보세요.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.uhkk.kr/daily-cost/">
+<meta property="og:title" content="나의 하루는 얼마인가?">
+<meta property="og:description" content="내 하루 유지비를 계산하고 캐릭터 카드로 공유해 보세요.">
+<title>나의 하루는 얼마인가?</title>
+<link rel="icon" href="./icon.svg">
+<link rel="stylesheet" href="./daily-cost.css">
+<script defer src="./daily-cost-config.js"></script>
+<script defer src="./daily-cost-math.js"></script>
+<script defer src="./daily-cost.js"></script>
+</head>
+<body>
+<main>
+<header>
+  <a id="app-home" href="./index.html">역노화</a>
+  <h1>나의 하루는<br>얼마인가?</h1>
+  <p>월세부터 치약 한 통까지, 내 생활을 유지하는 데 하루 얼마가 들까요?</p>
+  <button type="button" id="sample">예시 결과 보기</button>
+</header>
+<section aria-labelledby="input-title">
+  <h2 id="input-title">생활 유지비 입력</h2>
+  <p>내가 부담하는 금액을 입력하세요. 비워 둔 항목은 합계에서 빠집니다.</p>
+  <form id="costs">
+    <div id="categories"></div>
+    <button type="submit">결과 보기</button>
+  </form>
+  <p class="small">입력은 현재 페이지에서만 사용됩니다. 새로고침하면 지워집니다.</p>
+  <button type="button" id="reset" class="quiet">입력 초기화</button>
+</section>
+<section id="result" hidden aria-labelledby="result-title">
+  <h2 id="result-title" tabindex="-1">입력한 항목 기준 하루 유지비</h2>
+  <div id="card"></div>
+  <p id="totals"></p>
+  <div id="breakdown"></div>
+  <p class="small">월평균은 연간 비용을 12개월로 나눈 값입니다. 제품 구매비는 사용 기간에 걸쳐 나누어 계산합니다. 빠진 항목이 있으면 실제 유지비보다 낮게 나올 수 있습니다.</p>
+  <div class="actions">
+    <button type="button" id="share">공유하기</button>
+    <a id="save" download="my-daily-cost.png" hidden>이미지 저장</a>
+    <button type="button" id="copy">링크 복사</button>
+  </div>
+  <p id="status" role="status"></p>
+  <input id="share-url" aria-label="공개 체험 주소" readonly hidden>
+  <a href="#input-title">입력 수정</a>
+  <aside><p id="app-copy"></p><a id="app-cta" href="./index.html">역노화</a></aside>
+</section>
+<p id="notice" role="status"></p>
+<details>
+  <summary>계산 기준과 사용량 예시</summary>
+  <p>월 비용은 12를 곱해 365로 나눕니다. 주 비용은 7로, 연 비용은 365로 나눕니다. 제품은 가격을 사용 기간으로 나누거나, 용량당 가격에 하루 사용량을 곱합니다.</p>
+  <p>회당 사용량 예시는 계산을 위한 임의 값입니다. 제품 표시나 직접 측정한 값을 입력하세요. 용량과 회당 사용량에 같은 단위를 사용합니다.</p>
+  <p>캐릭터는 입력한 비용의 구성을 표현합니다.</p>
+</details>
+<footer><p class="small">만든 곳 <span aria-hidden="true">어ㅋㅋ 스튜디오</span><span class="sr-only">어크크 스튜디오</span> · 입력한 금액은 어디에도 보내거나 저장하지 않습니다.</p></footer>
+</main>
+</body>
+</html>

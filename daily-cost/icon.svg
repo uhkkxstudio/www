@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- 생성 파일 — 손으로 고치지 말 것. 도형은 tools/make-icon.js 에 있다. -->
+  <rect width="512" height="512" rx="112" fill="#fbf6ef"/>
+  <g transform="translate(-95 -95) scale(6.5)">
+    <g fill="none" stroke-width="5.5" stroke-linecap="round">
+      <path d="M26,54 a28,28 0 1,0 56,0 a28,28 0 1,0 -56,0 Z" stroke="#eadfce"/>
+      <path d="M54,26 A28,28 0 0,1 76.652,70.458" stroke="#3fc78f"/>
+      <path d="M70.458,76.652 A28,28 0 0,1 45.348,80.63" stroke="#8fd06b"/>
+      <path d="M37.542,76.652 A28,28 0 0,1 27.37,62.652" stroke="#f5b942"/>
+    </g>
+    <g transform="translate(3.333 15.323) scale(0.198)">
+      <path d="M256,120 C310,120 352,158 352,204 C352,250 310,286 256,286 C202,286 160,250 160,204 C160,158 202,120 256,120 Z" fill="#f6e9d8" stroke="#d9bf9c" stroke-width="8" stroke-linejoin="round"/>
+      <path d="M160,202 C160,156 202,120 256,120 C310,120 352,156 352,202 C342,174 306,158 256,158 C206,158 170,174 160,202 Z" fill="#f5b942"/>
+      <path d="M204,212 a18,21 0 1,0 36,0 a18,21 0 1,0 -36,0 Z" fill="#5a4a3c"/>
+      <path d="M272,212 a18,21 0 1,0 36,0 a18,21 0 1,0 -36,0 Z" fill="#5a4a3c"/>
+      <path d="M221,204 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0 Z" fill="#ffffff"/>
+      <path d="M289,204 a7,7 0 1,0 14,0 a7,7 0 1,0 -14,0 Z" fill="#ffffff"/>
+      <path d="M172,236 a16,10 0 1,0 32,0 a16,10 0 1,0 -32,0 Z" fill="#ffc4b3"/>
+      <path d="M308,236 a16,10 0 1,0 32,0 a16,10 0 1,0 -32,0 Z" fill="#ffc4b3"/>
+      <path d="M234,246 C244,262 268,262 278,246" fill="none" stroke="#f6857b" stroke-width="9" stroke-linejoin="round" stroke-linecap="round"/>
+    </g>
+  </g>
+</svg>
